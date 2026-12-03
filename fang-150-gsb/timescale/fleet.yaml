@@ -1,4 +1,4 @@
-defaultNamespace: fang-fha
+defaultNamespace: fang-gsb
 
 helm:
   repo: https://it-charts-dev.infortrend.com
