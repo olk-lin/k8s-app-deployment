@@ -1,5 +1,5 @@
 
-defaultNamespace: fang-fha
+defaultNamespace: fang-local
 
 helm:
   repo: https://it-charts-dev.infortrend.com
