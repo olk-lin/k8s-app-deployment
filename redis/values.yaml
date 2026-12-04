@@ -2,7 +2,7 @@ global:
   cattle: {clusterId: local, clusterName: local, rkePathPrefix: '', rkeWindowsPathPrefix: '',
     systemProjectId: p-fsbfr, url: 'https://eonkube.k8s1.local'}
 haproxy:
-  service: {type: NodePort}
+  service: {type: LoadBalancer}
 persistentVolume: {storageClassName: local-replica2-delay-bind}
 storageDefaultSetting: false
 
