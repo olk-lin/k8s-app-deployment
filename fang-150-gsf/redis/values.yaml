@@ -3,7 +3,7 @@ global:
     systemProjectId: p-fsbfr, url: 'https://eonkube.k8s1.local'}
 haproxy:
   service: {type: NodePort}
-persistentVolume: {storageClassName: gsf
+persistentVolume: {storageClassName: gsf}
 storageDefaultSetting: false
 
 
