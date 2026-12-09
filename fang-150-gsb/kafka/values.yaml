@@ -1,7 +1,7 @@
 broker:
-  persistence: {storageClass: gsb}
+  persistence: {storageClass: gsb-delay-bind}
 controller:
-  persistence: {storageClass: gsb}
+  persistence: {storageClass: gsb-delay-bind}
 externalAccess:
   broker:
     service: {type: NodePort}
