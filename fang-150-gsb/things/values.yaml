@@ -6,7 +6,7 @@ mqtt:
 node:
   service: {type: NodePort}
 postgresql-ha:
-  persistence: {storageClass: gsb}
+  persistence: {storageClass: gsb-delay-bind}
 storageDefaultSetting: false
 
 
